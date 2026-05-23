@@ -154,6 +154,12 @@ window.addEventListener("DOMContentLoaded", () => {
   img = document.getElementById("catImage");
   quote = document.getElementById("quote");
 
+img.addEventListener("click", () => {
+  if (currentCat) {
+    window.open(currentCat, "_blank");
+  }
+});
+
   const saved = getSavedCat();
 
   if (saved) {
