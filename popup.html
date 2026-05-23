@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Koty Apsona</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🐱Apson Cat Randomizer</h1>
+
+    <div class="cat-box">
+      <img id="catImage" src="" alt="Kot">
+    </div>
+
+    <p id="quote"></p>
+
+    <div class="buttons">
+      <button id="newCat">Nowy kot</button>
+      <button id="favCat">❤ Ulubiony</button>
+      <button id="soundToggle">🔊 Dźwięki: ON</button>
+    </div>
+
+    <h3>Ulubione</h3>
+    <div id="favorites"></div>
+
+  </div>
+
+  <audio id="openSound" src="open.mp3"></audio>
+  <audio id="closeSound" src="close.mp3"></audio>
+  <audio id="favSound" src="fav.mp3"></audio>
+
+  <script src="popup.js"></script>
+</body>
+</html>
