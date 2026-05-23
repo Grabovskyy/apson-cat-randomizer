@@ -4,10 +4,16 @@
   "version": "2.0",
   "description": "koty apsonika kox",
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+        "default_icon": {
+    "16": "16x16.png"
+    }
   },
   "permissions": ["storage"],
   "host_permissions": [
     "https://api.thecatapi.com/*"
-  ]
+  ],
+    "icons": {
+    "16": "16x16.png"
+  }
 }
