@@ -1,5 +1,8 @@
 # 🐱 Apson Cat Randomizer
 
+<img width="347" height="602" alt="image" src="https://github.com/user-attachments/assets/f229bbdb-2bac-4827-b488-faaae767c1e6" />
+
+
 ## 🇵🇱 Polski
 
 Apson Cat Randomizer to lekka i estetyczna wtyczka do przeglądarki Chrome, która wyświetla losowe zdjęcia kotów wraz z artystycznymi „AI opisami”.
